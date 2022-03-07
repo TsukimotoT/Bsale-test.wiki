@@ -1,7 +1,6 @@
 Bsale test tienda online
 
-BACKEND: Para el backend utilizamos node y express. Mediante express con la función express.Router() podemos acceder al contenido de la base de 
-         datos y mediante el app.use obtenemos las rutas api/product y api/category con los json de los datos.
+BACKEND: Para el backend utilizamos node y express. Mediante express con la función express.Router() podemos acceder al contenido de la base de datos y mediante el app.use obtenemos las rutas api/product y api/category con los json de los datos.
 
 FRONTEND: En el index.html ​empleamos boostrap para generar la barra de navegación y luego las tarjetas que obtendrán los atributos de los productos 
           de la base de datos.
